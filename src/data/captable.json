@@ -1,0 +1,245 @@
+{
+  "metadata": {
+    "company": "Acme Startup Inc.",
+    "source": "Cap Table Management System",
+    "extracted": "2025-01-15",
+    "total_capital_raised": 2750000
+  },
+  "common_stock": [
+    {
+      "id": 1,
+      "stockholder": "Jane Founder",
+      "shares": 5000000,
+      "date_issued": "2022-03-01",
+      "consideration": 5000,
+      "price_per_share": 0.001,
+      "voting_pct": 55,
+      "notes": "Founder shares - CEO"
+    },
+    {
+      "id": 2,
+      "stockholder": "Mike Cofounder",
+      "shares": 2500000,
+      "date_issued": "2022-03-01",
+      "consideration": 2500,
+      "price_per_share": 0.001,
+      "voting_pct": 27,
+      "notes": "Co-founder shares - CTO"
+    },
+    {
+      "id": 3,
+      "stockholder": "Lisa Early",
+      "shares": 500000,
+      "date_issued": "2022-06-15",
+      "consideration": 500,
+      "price_per_share": 0.001,
+      "voting_pct": 5,
+      "notes": "Early employee - VP Engineering"
+    }
+  ],
+  "preferred_stock": [
+    {
+      "id": 1,
+      "investor": "First Check Ventures",
+      "principal": 250000,
+      "date_invested": "2022-09-01",
+      "valuation_round": "Pre-Seed",
+      "shares_converted": 833333,
+      "accrued_interest": 12500,
+      "notes": "Pre-seed lead - $3M pre-money"
+    },
+    {
+      "id": 2,
+      "investor": "Angel Syndicate LLC",
+      "principal": 150000,
+      "date_invested": "2022-09-15",
+      "valuation_round": "Pre-Seed",
+      "shares_converted": 500000,
+      "accrued_interest": 7500,
+      "notes": "Pre-seed follow-on"
+    },
+    {
+      "id": 3,
+      "investor": "Horizon Capital",
+      "principal": 1500000,
+      "date_invested": "2023-11-01",
+      "valuation_round": "Seed",
+      "shares_converted": 1875000,
+      "accrued_interest": 45000,
+      "notes": "Seed lead - $8M pre-money"
+    },
+    {
+      "id": 4,
+      "investor": "Strategic Partners Fund",
+      "principal": 500000,
+      "date_invested": "2023-11-15",
+      "valuation_round": "Seed",
+      "shares_converted": 625000,
+      "accrued_interest": 15000,
+      "notes": "Seed follow-on"
+    },
+    {
+      "id": 5,
+      "investor": "Industry Angels",
+      "principal": 350000,
+      "date_invested": "2023-12-01",
+      "valuation_round": "Seed",
+      "shares_converted": 437500,
+      "accrued_interest": 10500,
+      "notes": "Seed extension"
+    }
+  ],
+  "option_grants": [
+    {
+      "id": 1,
+      "grant_date": "2022-06-15",
+      "grant_name": "Early Employee Pool",
+      "stockholder": "Lisa Early",
+      "new_options": 200000,
+      "total_options_after": 200000,
+      "price_per_share": 0.001,
+      "notes": "VP Engineering hire"
+    },
+    {
+      "id": 2,
+      "grant_date": "2023-01-15",
+      "grant_name": "2023 Refresh",
+      "stockholder": "Engineering Team",
+      "new_options": 400000,
+      "total_options_after": 400000,
+      "price_per_share": 0.30,
+      "notes": "Post pre-seed grants"
+    },
+    {
+      "id": 3,
+      "grant_date": "2024-02-01",
+      "grant_name": "2024 New Hires",
+      "stockholder": "New Employees",
+      "new_options": 350000,
+      "total_options_after": 350000,
+      "price_per_share": 0.66,
+      "notes": "Post-seed hire grants"
+    },
+    {
+      "id": 4,
+      "grant_date": "2024-06-01",
+      "grant_name": "Advisor Grants",
+      "stockholder": "Board Advisors",
+      "new_options": 100000,
+      "total_options_after": 100000,
+      "price_per_share": 0.66,
+      "notes": "Advisory board compensation"
+    }
+  ],
+  "option_conversions": [],
+  "capital_summary": [
+    {
+      "id": 1,
+      "round_name": "Pre-Seed",
+      "total_raised": 400000,
+      "date_range": "2022",
+      "valuation": 3000000,
+      "notes": "First institutional round"
+    },
+    {
+      "id": 2,
+      "round_name": "Seed",
+      "total_raised": 2350000,
+      "date_range": "2023-2024",
+      "valuation": 8000000,
+      "notes": "Seed round with multiple closes"
+    }
+  ],
+  "ownership_summary": [
+    {
+      "id": 1,
+      "as_of_date": "2025-01-15",
+      "stockholder": "Jane Founder",
+      "common_shares": 5000000,
+      "preferred_shares": 0,
+      "options": 0,
+      "total_shares": 5000000,
+      "ownership_pct": 41.3,
+      "voting_pct": 55,
+      "notes": "Founder & CEO"
+    },
+    {
+      "id": 2,
+      "as_of_date": "2025-01-15",
+      "stockholder": "Mike Cofounder",
+      "common_shares": 2500000,
+      "preferred_shares": 0,
+      "options": 0,
+      "total_shares": 2500000,
+      "ownership_pct": 20.7,
+      "voting_pct": 27,
+      "notes": "Co-founder & CTO"
+    },
+    {
+      "id": 3,
+      "as_of_date": "2025-01-15",
+      "stockholder": "Lisa Early",
+      "common_shares": 500000,
+      "preferred_shares": 0,
+      "options": 200000,
+      "total_shares": 700000,
+      "ownership_pct": 5.8,
+      "voting_pct": 5,
+      "notes": "VP Engineering"
+    },
+    {
+      "id": 4,
+      "as_of_date": "2025-01-15",
+      "stockholder": "Pre-Seed Investors",
+      "common_shares": 0,
+      "preferred_shares": 1333333,
+      "options": 0,
+      "total_shares": 1333333,
+      "ownership_pct": 11.0,
+      "voting_pct": 0,
+      "notes": "First Check + Angel Syndicate"
+    },
+    {
+      "id": 5,
+      "as_of_date": "2025-01-15",
+      "stockholder": "Seed Investors",
+      "common_shares": 0,
+      "preferred_shares": 2937500,
+      "options": 0,
+      "total_shares": 2937500,
+      "ownership_pct": 24.3,
+      "voting_pct": 0,
+      "notes": "Horizon + Strategic + Industry Angels"
+    },
+    {
+      "id": 6,
+      "as_of_date": "2025-01-15",
+      "stockholder": "Option Pool",
+      "common_shares": 0,
+      "preferred_shares": 0,
+      "options": 1050000,
+      "total_shares": 1050000,
+      "ownership_pct": 8.7,
+      "voting_pct": 0,
+      "notes": "Allocated employee options"
+    },
+    {
+      "id": 7,
+      "as_of_date": "2025-01-15",
+      "stockholder": "Unallocated Pool",
+      "common_shares": 0,
+      "preferred_shares": 0,
+      "options": 579167,
+      "total_shares": 579167,
+      "ownership_pct": 4.8,
+      "voting_pct": 0,
+      "notes": "Available for future grants"
+    }
+  ],
+  "timeline": [
+    { "date": "2022-Q1", "event": "Company Founded", "ownershipPct": 100, "totalShares": 8000000 },
+    { "date": "2022-Q3", "event": "Pre-Seed Close", "ownershipPct": 85, "totalShares": 9333333 },
+    { "date": "2023-Q4", "event": "Seed Round", "ownershipPct": 62, "totalShares": 12100000 },
+    { "date": "2025-Q1", "event": "Current", "ownershipPct": 55, "totalShares": 12100000 }
+  ]
+}

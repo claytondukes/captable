@@ -13,7 +13,7 @@ majority compliance.
 - **PDF Export** - Generate professional cap table reports
 - **Fully Configurable** - White-label for any company via environment variables
 
-## Obligatory Screenshots
+## Obligatory Screenshot
 
 ![Dashboard](dashboard.png)
 
